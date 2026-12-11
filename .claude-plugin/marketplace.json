@@ -1,0 +1,23 @@
+{
+  "name": "skillsui",
+  "description": "Free UI design skills from Skills UI. Each one teaches your AI coding agent a complete visual style.",
+  "owner": {
+    "name": "Skills UI",
+    "url": "https://skillsui.app"
+  },
+  "plugins": [
+    {
+      "name": "design-skills",
+      "source": "./",
+      "description": "Five UI design styles for Claude Code: Glassmorphism, Neobrutalism, Modern SaaS, Clean and Neumorphism.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Skills UI",
+        "url": "https://skillsui.app"
+      },
+      "homepage": "https://skillsui.app/skills?utm_source=github&utm_medium=plugin&utm_campaign=free-skills",
+      "repository": "https://github.com/skillsui/skills",
+      "keywords": ["design", "ui", "frontend", "glassmorphism", "neobrutalism", "neumorphism", "saas", "tailwind"]
+    }
+  ]
+}
