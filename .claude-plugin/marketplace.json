@@ -16,8 +16,18 @@
         "url": "https://skillsui.app"
       },
       "homepage": "https://skillsui.app/skills?utm_source=github&utm_medium=plugin&utm_campaign=free-skills",
-      "repository": "https://github.com/skillsui/skills",
-      "keywords": ["design", "ui", "frontend", "glassmorphism", "neobrutalism", "neumorphism", "saas", "tailwind"]
+      "repository": "https://github.com/skillsui/claude-code-design-skills",
+      "keywords": [
+        "design",
+        "ui",
+        "frontend",
+        "glassmorphism",
+        "neobrutalism",
+        "neumorphism",
+        "saas",
+        "tailwind"
+      ],
+      "license": "MIT"
     }
   ]
 }

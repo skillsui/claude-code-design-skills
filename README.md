@@ -9,13 +9,13 @@ Five styles are free here. See every style running live, and get 50+ more, at **
 **Any agent (Claude Code, Cursor, Codex, and more):**
 
 ```bash
-npx skills add skillsui/skills
+npx skills add skillsui/claude-code-design-skills
 ```
 
 **Claude Code plugin:**
 
 ```
-/plugin marketplace add skillsui/skills
+/plugin marketplace add skillsui/claude-code-design-skills
 /plugin install design-skills@skillsui
 ```
 
@@ -75,3 +75,7 @@ Each folder has two files:
 ## More styles
 
 Jarvis HUD, Cyber Brutalism, Dark Luxury, Bento Grid, Fintech dashboards, animated shader backgrounds and 50+ more, each with a live preview, at **[skillsui.app](https://skillsui.app/skills?utm_source=github&utm_medium=readme&utm_campaign=free-skills)**.
+
+## License
+
+MIT. Use these skills in personal and commercial projects.
